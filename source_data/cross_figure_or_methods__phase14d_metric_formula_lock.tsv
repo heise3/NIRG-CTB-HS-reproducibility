@@ -1,0 +1,8 @@
+metric	full_name	formula	score_range	claim_boundary
+CTS	Cell-context Transfer Score	0.45*scRNA_activity_component + 0.35*scPagwas_component + 0.20*niche_component - 0.05*FMS_cell	0-1 after clipping	bulk-to-cell context transfer only; not pathogenic or causal cell proof
+MSS	Model Stability Score	0.35*nested_auc_component + 0.25*lodo_auc_component + 0.20*threshold_component + 0.20*negative_control_component	0-1	candidate signature stability/calibration-risk audit only; not clinical diagnostic model
+GASS	Genetic Association Support Score	0.50*FDR_component + 0.25*nominal_p_component + 0.15*tissue_recurrence_component + 0.10*gene_context_component	0-1	association support only; no causal genetic validation without colocalization/fine-mapping
+NTS	Niche/pathway Transfer Score	normalized integrated Figure7 CellChat+Reactome+scPagwas support score	0-1	candidate interaction/pathway niche only; no causal ligand-receptor mechanism
+PCS	Perturbation Concordance Score	0.45*max_virtual_KO_evidence + 0.20*completed_run_component + 0.15*tier1_component + 0.20*DRG_volume_component	0-1	virtual perturbation concordance only; not real KO/OE
+STS	Spatial Transfer Score	0.40*positive_colocalization + 0.30*NIRG_high_enrichment + 0.30*RCTD_CARD_concordance - sample_size_penalty	0-1 after clipping	spatial transcriptomic co-localization/transfer only; not protein localization
+FMS	Failure Mode Score	weighted count of reliability flags; reported beside every metric	higher means higher reliability risk	risk audit only; not a biological negative conclusion by itself

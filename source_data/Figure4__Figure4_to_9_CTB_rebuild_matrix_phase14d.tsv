@@ -1,0 +1,7 @@
+new_figure	new_title	primary_metric	top_score	source_ready	reuse_old_figure	recommended_action	main_risk	claim_boundary	rebuild_priority
+Figure4	Bulk-to-cell context transfer benchmark	CTS	0.978	True	old Figure1 + Figure2 candidate pool	REBUILD_AS_CTS_BENCHMARK	cell-number and annotation inflation; candidate cells only	candidate cell-context transfer only	HIGH
+Figure5	Candidate signature stability and calibration-risk benchmark	MSS	0.793	True	old Figure3 + Phase7Q	REBUILD_AS_MODEL_STABILITY_AUDIT	AUC high but fixed-threshold utility unstable; controls also perform	candidate signature audit only	HIGH
+Figure6	Gene-context importance and genetic association support	GASS plus gene-context support	0.36	True	old Figure5 + Figure6	REBUILD_WITH_ASSOCIATION_BOUNDARY	no tissue-level FDR support for candidate genes	association and prioritization only	MEDIUM
+Figure7	Stromal-immune communication and pathway niche transfer	NTS	1.0	True	old Figure7	REBUILD_AS_NICHE_TRANSFER_BENCHMARK	CellChat/Reactome are inference layers, not mechanisms	candidate interaction/pathway niche only	MEDIUM_HIGH
+Figure8	Focused virtual perturbation concordance benchmark	PCS	0.945	True	old Figure8	REBUILD_AS_PCS_WITH_STRONG_BOUNDARY	virtual KO/OE only; no experimental perturbation	virtual perturbation concordance only	MEDIUM
+Figure9	Spatial niche transfer and co-localization benchmark	STS	0.891	True	formal spatial deconvolution Figure9B	REBUILD_AS_STS_BENCHMARK	small spatial sample size and transcriptomic co-localization only	spatial transcriptomic transfer only	HIGH

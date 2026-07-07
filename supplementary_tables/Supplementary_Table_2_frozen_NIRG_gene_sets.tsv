@@ -1,0 +1,87 @@
+gene_set	gene_symbol	gene_name	evidence_count	main_evidence	reason_for_core_inclusion
+core	TAC1	tachykinin precursor 1	2	KEGG/UniProt/PubMed curated | substance P neuropeptide neurogenic inflammation	substance P neuropeptide; canonical neurogenic inflammation mediator
+core	TACR1	tachykinin receptor 1	2	KEGG/UniProt/PubMed curated | substance P neuropeptide neurogenic inflammation	substance P receptor; neurogenic inflammation and itch/pain signaling
+core	CALCA	calcitonin related polypeptide alpha	2	KEGG/Reactome/UniProt/PubMed curated | CGRP neurogenic inflammation	CGRP alpha precursor; sensory neuropeptide vasodilation/inflammation
+core	CALCRL	calcitonin receptor like receptor	2	KEGG/Reactome/UniProt/PubMed curated | CGRP neurogenic inflammation	CGRP receptor component with RAMP1
+core	RAMP1	receptor activity modifying protein 1	2	Reactome/UniProt/PubMed curated | CGRP receptor complex	CGRP receptor accessory component
+core	TRPV1	transient receptor potential cation channel subfamily V member 1	2	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	nociceptor TRP channel; heat/pain/itch/neurogenic inflammation
+core	TRPA1	transient receptor potential cation channel subfamily A member 1	2	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	nociceptor TRP channel; irritant itch and neurogenic inflammation
+core	TRPM8	transient receptor potential cation channel subfamily M member 8	2	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	sensory TRP channel; cooling/pruritus and pain modulation
+core	P2RX3	purinergic receptor P2X 3	2	Reactome/UniProt/PubMed curated | purinergic signaling nociception	sensory neuron purinergic pain/itch receptor
+core	P2RX7	purinergic receptor P2X 7	2	Reactome/UniProt/PubMed curated | purinergic signaling nociception	purinergic neuroimmune inflammasome-associated receptor
+core	MRGPRX1	MAS related GPR family member X1	2	GeneCards/UniProt/PubMed curated | MRGPR itch mast cell sensory neuron	human itch/sensory neuron GPCR
+core	MRGPRX2	MAS related GPR family member X2	2	GeneCards/UniProt/PubMed curated | MRGPR itch mast cell sensory neuron	mast cell/neuroimmune itch and pseudo-allergic activation receptor
+core	F2RL1	F2R like trypsin receptor 1	2	GO/GeneCards/PubMed curated | PAR2 protease itch neurogenic inflammation	PAR2; protease itch and neurogenic inflammation receptor
+core	IL31	interleukin 31	2	GO/Reactome/PubMed curated | IL31 pruritus JAK STAT	canonical cytokine itch mediator
+core	IL31RA	interleukin 31 receptor A	2	GO/Reactome/PubMed curated | IL31 pruritus JAK STAT	IL-31 receptor; pruritus axis
+core	OSM	oncostatin M	2	GO/Reactome/PubMed curated | OSM OSMR skin inflammation itch	skin inflammation/itch cytokine linked to OSMR signaling
+core	OSMR	oncostatin M receptor	2	GO/Reactome/PubMed curated | OSM OSMR skin inflammation itch	OSM/IL-31 family receptor component relevant to itch dermatitis
+core	NGF	nerve growth factor	2	Reactome/GO/PubMed curated | NGF nociceptor sensitization	neurotrophin; sensory nerve growth and pain sensitization
+core	NTRK1	neurotrophic receptor tyrosine kinase 1	2	Reactome/GO/PubMed curated | neurotrophin receptor nociception	NGF receptor TrkA; nociceptor sensitization
+core	BDNF	brain derived neurotrophic factor	2	Reactome/GO/PubMed curated | BDNF neuroimmune pain	neurotrophin involved in pain and neuroimmune signaling
+core	NTRK2	neurotrophic receptor tyrosine kinase 2	2	Reactome/GO/PubMed curated | neurotrophin receptor nociception	BDNF receptor TrkB; neurotrophin signaling
+core	JAK1	Janus kinase 1	2	Reactome/MSigDB/PubMed curated | JAK STAT itch axis	JAK/STAT itch cytokine signaling node
+core	JAK2	Janus kinase 2	2	Reactome/MSigDB/PubMed curated | JAK STAT itch axis	JAK/STAT itch cytokine signaling node
+core	STAT3	signal transducer and activator of transcription 3	2	Reactome/MSigDB/PubMed curated | JAK STAT itch axis	JAK/STAT inflammatory itch pathway transcription factor
+core	SCN9A	sodium voltage-gated channel alpha subunit 9	2	GO/UniProt/PubMed curated | nociceptor sodium channel pain	Nav1.7; pain/nociceptor excitability
+core	SCN10A	sodium voltage-gated channel alpha subunit 10	2	GO/UniProt/PubMed curated | nociceptor sodium channel pain	Nav1.8; nociceptor excitability
+core	SCN11A	sodium voltage-gated channel alpha subunit 11	2	GO/UniProt/PubMed curated | nociceptor sodium channel pain	Nav1.9; nociceptor excitability
+core	NPY	neuropeptide Y	2	KEGG/UniProt/PubMed curated | neuropeptide Y neuroimmune	neuropeptide with neuroimmune and vascular effects
+core	VIP	vasoactive intestinal peptide	2	KEGG/UniProt/PubMed curated | VIP neuropeptide immune modulation	neuropeptide involved in immune modulation and vasodilation
+core	ADCYAP1	adenylate cyclase activating polypeptide 1	2	KEGG/UniProt/PubMed curated | PACAP neuroimmune sensory signaling	PACAP neuropeptide; neuroimmune signaling
+core	ADCYAP1R1	ADCYAP receptor type I	2	KEGG/UniProt/PubMed curated | PACAP neuroimmune sensory signaling	PACAP receptor; neuroimmune and sensory signaling
+extended	CALCB	calcitonin related polypeptide beta	1	KEGG/Reactome/UniProt/PubMed curated | CGRP neurogenic inflammation	
+extended	RAMP2	receptor activity modifying protein 2	1	Reactome/UniProt/PubMed curated | CGRP receptor complex	
+extended	RAMP3	receptor activity modifying protein 3	1	Reactome/UniProt/PubMed curated | CGRP receptor complex	
+extended	NTRK3	neurotrophic receptor tyrosine kinase 3	1	Reactome/GO/PubMed curated | neurotrophin receptor nociception	
+extended	NPY1R	neuropeptide Y receptor Y1	1	KEGG/UniProt/PubMed curated | neuropeptide Y neuroimmune	
+extended	NPY2R	neuropeptide Y receptor Y2	1	KEGG/UniProt/PubMed curated | neuropeptide Y neuroimmune	
+extended	VIPR1	vasoactive intestinal peptide receptor 1	1	KEGG/UniProt/PubMed curated | VIP neuropeptide immune modulation	
+extended	VIPR2	vasoactive intestinal peptide receptor 2	1	KEGG/UniProt/PubMed curated | VIP neuropeptide immune modulation	
+extended	P2RX1	purinergic receptor P2X 1	1	Reactome/UniProt/PubMed curated | purinergic signaling nociception	
+extended	P2RX2	purinergic receptor P2X 2	1	Reactome/UniProt/PubMed curated | purinergic signaling nociception	
+extended	P2RX4	purinergic receptor P2X 4	1	Reactome/UniProt/PubMed curated | purinergic signaling nociception	
+extended	P2RY1	purinergic receptor P2Y1	1	Reactome/UniProt/PubMed curated | purinergic signaling nociception	
+extended	P2RY2	purinergic receptor P2Y2	1	Reactome/UniProt/PubMed curated | purinergic signaling nociception	
+extended	P2RY12	purinergic receptor P2Y12	1	Reactome/UniProt/PubMed curated | purinergic signaling nociception	
+extended	MRGPRX3	MAS related GPR family member X3	1	GeneCards/UniProt/PubMed curated | MRGPR itch mast cell sensory neuron	
+extended	MRGPRX4	MAS related GPR family member X4	1	GeneCards/UniProt/PubMed curated | MRGPR itch mast cell sensory neuron	
+extended	TRPV2	transient receptor potential cation channel subfamily V member 2	1	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	
+extended	TRPV3	transient receptor potential cation channel subfamily V member 3	1	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	
+extended	TRPV4	transient receptor potential cation channel subfamily V member 4	1	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	
+extended	TRPM3	transient receptor potential cation channel subfamily M member 3	1	GO/UniProt/PubMed curated | TRP channel sensory neuron pain itch	
+extended	IL4R	interleukin 4 receptor	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	IL13RA1	interleukin 13 receptor subunit alpha 1	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	IL6	interleukin 6	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	IL6R	interleukin 6 receptor	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	IL1B	interleukin 1 beta	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	IL1R1	interleukin 1 receptor type 1	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	TNF	tumor necrosis factor	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	TNFRSF1A	TNF receptor superfamily member 1A	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	PTGS2	prostaglandin-endoperoxide synthase 2	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	PLA2G4A	phospholipase A2 group IVA	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	PRKCA	protein kinase C alpha	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	PRKCQ	protein kinase C theta	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	NTS	neurotensin	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	NTSR1	neurotensin receptor 1	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	HTR3A	5-hydroxytryptamine receptor 3A	1	KEGG/UniProt/PubMed curated | serotonin itch pain	
+extended	HTR7	5-hydroxytryptamine receptor 7	1	KEGG/UniProt/PubMed curated | serotonin itch pain	
+extended	OPRM1	opioid receptor mu 1	1	KEGG/UniProt/PubMed curated | opioid itch pain	
+extended	OPRK1	opioid receptor kappa 1	1	KEGG/UniProt/PubMed curated | opioid itch pain	
+extended	OPRD1	opioid receptor delta 1	1	KEGG/UniProt/PubMed curated | opioid itch pain	
+extended	SST	somatostatin	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	SSTR2	somatostatin receptor 2	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	CXCL8	C-X-C motif chemokine ligand 8	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	CCR2	C-C motif chemokine receptor 2	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	CCL2	C-C motif chemokine ligand 2	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	CXCR4	C-X-C motif chemokine receptor 4	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	VEGFA	vascular endothelial growth factor A	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	EDN1	endothelin 1	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	EDNRA	endothelin receptor type A	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	EDNRB	endothelin receptor type B	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	KIT	KIT proto-oncogene receptor tyrosine kinase	1	HPA/GeneCards/PubMed curated | mast cell neuroimmune itch	
+extended	KITLG	KIT ligand	1	HPA/GeneCards/PubMed curated | mast cell neuroimmune itch	
+extended	ACHE	acetylcholinesterase	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	CHRNA7	cholinergic receptor nicotinic alpha 7 subunit	1	PubMed curated + database cross-check | neurogenic inflammation	
+extended	HRH1	histamine receptor H1	1	KEGG/UniProt/PubMed curated | histamine itch	
+extended	HRH4	histamine receptor H4	1	KEGG/UniProt/PubMed curated | histamine itch	

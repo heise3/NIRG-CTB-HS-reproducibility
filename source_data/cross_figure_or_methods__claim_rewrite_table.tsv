@@ -1,0 +1,9 @@
+unsafe_wording	safe_replacement	reason
+diagnostic biomarker	candidate signature or candidate feature pool	No prospective clinical validation, fixed threshold validation or decision-curve evidence.
+key pathogenic cell	candidate NIRG-transfer cell population	Cell-context transfer is computational and may reflect annotation or cell-abundance effects.
+causal gene	candidate gene with association-level support	GASS lacks tissue-level FDR support and does not prove causality.
+validated mechanism	candidate interaction/pathway niche	CellChat and ReactomeGSA infer communication and pathways but do not perturb cells.
+real knockout or overexpression	virtual perturbation concordance	scTenifoldKnk outputs are computational predictions.
+protein spatial localization	spatial transcriptomic co-localization	Spatial transcriptomics measures RNA and deconvolution, not protein localization.
+drug target or efficacy	candidate follow-up priority	No drug perturbation or clinical response validation is included in Phase14F.
+HS-specific NIRG mechanism	NIRG axis transferability with specificity limitations	DSS and ASS remain weak against AD/psoriasis and inflammatory controls.

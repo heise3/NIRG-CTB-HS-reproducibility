@@ -1,0 +1,10 @@
+figure	legend_status	claim_boundary	needs_final_legend_after_final_figures
+Figure1	rewired_to_CTB_v0	framework/resource map only	True
+Figure2	rewired_to_CTB_v0	axis-specificity audit only	True
+Figure3	rewired_to_CTB_v0	disease-specificity benchmark only	True
+Figure4	rewired_to_CTB_v0	candidate cell-context transfer only	True
+Figure5	rewired_to_CTB_v0	candidate signature audit only	True
+Figure6	rewired_to_CTB_v0	association-level prioritization only	True
+Figure7	rewired_to_CTB_v0	candidate interaction/pathway niche only	True
+Figure8	rewired_to_CTB_v0	virtual perturbation concordance only	True
+Figure9	rewired_to_CTB_v0	spatial transcriptomic transfer only	True

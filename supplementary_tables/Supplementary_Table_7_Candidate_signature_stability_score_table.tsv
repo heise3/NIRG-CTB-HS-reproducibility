@@ -1,0 +1,2 @@
+metric	nested_auc_median	lodo_auc_median	lodo_balanced_accuracy_median	nested_component	lodo_component	threshold_component	negative_control_component	MSS_score	FMS_score	FMS_flags	claim_boundary
+MSS	1.0	0.9921875	0.5	1.0	0.9921875	0.625	0.35	0.7930468749999999	5	fixed_threshold_unstable;negative_controls_also_perform;ranking_high_but_classification_unstable	candidate signature stability/calibration-risk audit only; not a clinical diagnostic model

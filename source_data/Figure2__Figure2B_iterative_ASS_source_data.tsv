@@ -1,0 +1,7 @@
+gene_set	control_family	control_mode	dataset_n	median_ASS_z	median_NIRG_percentile	median_NIRG_minus_control_delta	decision
+NIRG_core	expression_matched	iterative_size_matched	9	-0.0546025023854826	0.455	-0.0399165505638533	NIRG_NOT_ABOVE_CONTROL_IN_MEDIAN
+NIRG_core	inflammation_general_reference_size_matched	iterative_size_matched	9	-7.699399740128453	0.0	-1.935889499082121	NIRG_NOT_ABOVE_CONTROL_IN_MEDIAN
+NIRG_core	random_size_matched	iterative_size_matched	9	0.0082067565508694	0.51	0.0046790171176793	NIRG_EXCEEDS_CONTROL_IN_MEDIAN
+NIRG_extended	expression_matched	iterative_size_matched	9	3.166326562674852	0.995	0.8348664660492358	NIRG_EXCEEDS_CONTROL_IN_MEDIAN
+NIRG_extended	inflammation_general_reference_size_matched	iterative_size_matched	9	-16.613026992566915	0.0	-1.3927887013978044	NIRG_NOT_ABOVE_CONTROL_IN_MEDIAN
+NIRG_extended	random_size_matched	iterative_size_matched	9	3.137965229784188	1.0	0.8546904902883932	NIRG_EXCEEDS_CONTROL_IN_MEDIAN

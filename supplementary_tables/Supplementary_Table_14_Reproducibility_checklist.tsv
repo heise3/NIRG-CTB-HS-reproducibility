@@ -1,0 +1,13 @@
+check_item	status	evidence_or_note
+frozen_NIRG_sets_documented	YES	Phase0B frozen NIRG core/extended sets are fixed inputs; Phase14G did not alter them.
+public_dataset_inventory_documented	YES	Dataset locks and sensitivity flags exist in prior phases.
+metric_formulas_documented	YES	Phase14G outputs CTB_metric_formula_table.tsv and methods text.
+source_data_per_main_figure	YES	Figure2-9 source data are mapped; Figure1 uses framework/resource maps.
+failure_modes_reported	YES	FMS and claim-boundary tables are preserved.
+new_analysis_in_phase14g	NO	Phase14G is manuscript rewire only.
+clinical_diagnostic_claim	NO	MSS is described as stability/calibration-risk audit only.
+causal_gene_claim	NO	GASS is described as association-level prioritization only.
+real_perturbation_claim	NO	PCS is described as virtual perturbation concordance only.
+protein_localization_claim	NO	STS is described as spatial transcriptomic transfer only.
+external_code_environment_locked	PARTIAL	Earlier dependency locks exist; final manuscript repository lock still needs Phase14H/10-level assembly.
+final_submission_docx_ready	NO	Methods and supplement text are ready for assembly, not final submission.

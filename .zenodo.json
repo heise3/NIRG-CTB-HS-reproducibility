@@ -1,0 +1,26 @@
+{
+  "title": "NIRG-CTB reproducibility release",
+  "upload_type": "software",
+  "description": "Processed source data, supplementary tables, figures and workflow reference scripts for the NIRG-CTB hidradenitis suppurativa neurogenic inflammation context-transferability benchmark.",
+  "creators": [
+    {
+      "name": "Liang, Peng",
+      "orcid": "0009-0002-8402-8694"
+    },
+    {
+      "name": "Wu, Jie",
+      "orcid": "0009-0001-5603-7334"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "hidradenitis suppurativa",
+    "neurogenic inflammation",
+    "bioinformatics",
+    "single-cell transcriptomics",
+    "spatial transcriptomics",
+    "benchmark"
+  ],
+  "related_identifiers": [],
+  "access_right": "open"
+}
